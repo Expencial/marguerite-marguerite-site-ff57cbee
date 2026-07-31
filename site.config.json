@@ -1,0 +1,132 @@
+{
+  "businessName": "Marguerite",
+  "locale": "fr",
+  "tagline": "Votre site, tout simplement",
+  "meta": {
+    "title": "Marguerite — Votre site, simplement",
+    "description": "Marguerite transforme votre activité en un site clair, élégant et prêt à être partagé — directement depuis WhatsApp."
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu"
+  },
+  "navigation": {
+    "ariaLabel": "Navigation principale",
+    "items": [
+      { "label": "Comment ça marche", "href": "#methode" },
+      { "label": "Votre site", "href": "#essentiels" },
+      { "label": "Le parcours", "href": "#parcours" }
+    ],
+    "contactLabel": "Commencer"
+  },
+  "hero": {
+    "eyebrow": "L’atelier web dans votre poche",
+    "title": "Votre idée mérite sa place sur le web.",
+    "description": "Décrivez-nous votre activité comme vous le feriez à un ami. Marguerite en fait un site soigné, rapide et prêt à partager.",
+    "primaryCta": { "label": "Créer mon site", "href": "#projet" },
+    "secondaryCta": { "label": "Découvrir la méthode", "href": "#methode" },
+    "note": "Aucun jargon. Aucun outil compliqué.",
+    "visualLabel": "Créé avec soin",
+    "visualCaption": "Votre univers · Votre histoire · Votre site",
+    "visualAlt": "Aperçu illustré d’un site élégant affiché sur ordinateur et mobile"
+  },
+  "about": {
+    "eyebrow": "Une conversation suffit",
+    "title": "Vous racontez. Marguerite compose.",
+    "body": [
+      "Votre métier, vos couleurs, une photo que vous aimez : envoyez ce que vous avez, simplement. Nous transformons chaque détail en une présence en ligne qui vous ressemble.",
+      "Vous suivez l’avancée sans quitter la conversation et pouvez demander des ajustements avec vos propres mots. Le web redevient enfin léger."
+    ],
+    "highlight": "Un site humain, né d’un échange humain.",
+    "imageLabel": "Tout part d’ici",
+    "imageAlt": "Conversation illustrée montrant la création simple d’un site depuis un téléphone"
+  },
+  "services": {
+    "eyebrow": "L’essentiel, bien fait",
+    "title": "Un vrai site. Sans le parcours du combattant.",
+    "intro": "Chaque détail est pensé pour vous présenter clairement, inspirer confiance et donner envie de vous contacter.",
+    "items": [
+      {
+        "icon": "spark",
+        "title": "À votre image",
+        "description": "Une identité visuelle sensible, des mots justes et une mise en page adaptée à votre activité."
+      },
+      {
+        "icon": "mobile",
+        "title": "Beau partout",
+        "description": "Votre site reste fluide, lisible et rapide sur téléphone, tablette comme ordinateur."
+      },
+      {
+        "icon": "care",
+        "title": "Toujours vivant",
+        "description": "Un changement d’horaire, une nouvelle offre, une autre photo ? Il suffit de nous l’écrire."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Chaque activité a son langage",
+    "title": "Une présence qui ne ressemble qu’à vous.",
+    "intro": "Douce, vive, précise ou généreuse : la direction créative s’accorde à votre histoire, jamais à un modèle figé.",
+    "items": [
+      {
+        "label": "Savoir-faire",
+        "caption": "Chaleureux · authentique · tactile",
+        "alt": "Exemple abstrait de site aux tons terre cuite pour une activité artisanale",
+        "colors": ["#F3B794", "#A74E3A"]
+      },
+      {
+        "label": "Bien-être",
+        "caption": "Calme · lumineux · naturel",
+        "alt": "Exemple abstrait de site vert sauge pour une activité de bien-être",
+        "colors": ["#C9D8BD", "#637D64"]
+      },
+      {
+        "label": "Création",
+        "caption": "Singulier · coloré · expressif",
+        "alt": "Exemple abstrait de site violet et jaune pour une activité créative",
+        "colors": ["#D8C7F4", "#71539E"]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Le parcours",
+    "title": "Du premier message au site en ligne.",
+    "note": "Vous gardez la main à chaque étape. Rien n’est publié sans votre accord.",
+    "steps": [
+      { "label": "01", "value": "Vous racontez votre projet" },
+      { "label": "02", "value": "Marguerite crée votre univers" },
+      { "label": "03", "value": "Vous relisez et ajustez" },
+      { "label": "04", "value": "Votre site est prêt à partager" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Prêt à commencer ?",
+    "title": "Faisons fleurir votre idée.",
+    "intro": "Pour lancer votre site, il nous faut seulement quelques mots. Le reste se construit ensemble.",
+    "prompts": [
+      "Le nom de votre activité",
+      "Ce que vous proposez",
+      "L’ambiance que vous aimez"
+    ],
+    "note": "Écrivez comme vous parlez — Marguerite s’occupe du web."
+  },
+  "footer": {
+    "summary": "Des sites simples, beaux et humains, créés au fil d’une conversation.",
+    "legal": "© 2026 Marguerite. Tous droits réservés.",
+    "backToTop": "Retour en haut"
+  },
+  "palette": {
+    "background": "#F8F5EE",
+    "surface": "#FFFDF8",
+    "ink": "#24332A",
+    "muted": "#68736B",
+    "accent": "#E56445",
+    "accentContrast": "#FFFDF8",
+    "secondary": "#2E6348",
+    "line": "#D9DED6"
+  },
+  "fontPair": {
+    "display": "\"DM Serif Display\", Georgia, serif",
+    "body": "\"DM Sans\", system-ui, sans-serif",
+    "stylesheetUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap"
+  }
+}
