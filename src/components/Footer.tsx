@@ -21,6 +21,7 @@ export function Footer({ businessName, tagline, footer }: FooterProps) {
           <span aria-hidden="true">↑</span>
         </a>
       </div>
+      <p className="shell footer-thanks">{footer.thankYou}</p>
       <div className="shell footer-legal">
         <small>{footer.legal}</small>
       </div>

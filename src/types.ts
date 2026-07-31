@@ -79,6 +79,7 @@ export interface SiteConfig {
   };
   footer: {
     summary: string;
+    thankYou: string;
     legal: string;
     backToTop: string;
   };
